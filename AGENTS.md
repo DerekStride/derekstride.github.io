@@ -42,7 +42,6 @@ The site has several content collections defined in `_config.yml`:
 ### Jekyll Plugins
 - `jekyll-feed` - RSS feeds for posts, books, and talks
 - `jekyll-postcss` - PostCSS/Tailwind integration
-- `jekyll-graphviz` - Graphviz diagram rendering
 
 ### Layouts
 - `default.html` - Base layout with head, nav, and container

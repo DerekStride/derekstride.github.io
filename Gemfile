@@ -7,7 +7,6 @@ gem "bigdecimal"
 group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.12"
   gem "jekyll-postcss"
-  gem "jekyll-graphviz-dot"
 end
 
 group :development do
