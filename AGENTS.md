@@ -8,17 +8,19 @@ This is a personal website/blog built with Jekyll 4.4 and deployed to GitHub Pag
 
 ## Development Commands
 
+**Set up local development:**
+```bash
+mise install
+bundle install
+npm ci
+```
+The `.mise.toml` file pins the Ruby and Node.js versions used locally and in CI. Ensure mise is installed and activated in your shell before running these commands.
+
 **Start local development server:**
 ```bash
 npm run server
 ```
 This runs `bundle exec jekyll serve --watch --drafts` which serves the site at http://localhost:4000 with live reload and draft posts visible.
-
-**Install dependencies:**
-```bash
-bundle install
-npm install
-```
 
 ## Architecture
 
