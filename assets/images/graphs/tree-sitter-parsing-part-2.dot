@@ -1,0 +1,12 @@
+digraph treeSitterParse2 {
+  graph [fontsize=24, fontname = "roboto"]
+  edge [fontsize=24, fontname = "roboto"]
+  node [fontsize=24, fontname = "roboto"]
+  ranksep = 1
+  nodesep = .25
+  edge [style="setlinewidth(3)"]
+
+  x [shape=box, label="x"]
+  plus [shape=box, label="*"]
+  y [shape=box, label="y"]
+}

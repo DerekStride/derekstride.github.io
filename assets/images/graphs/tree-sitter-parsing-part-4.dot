@@ -1,0 +1,21 @@
+digraph treeSitterParse4 {
+  graph [fontsize=24, fontname = "roboto"]
+  edge [fontsize=24, fontname = "roboto"]
+  node [fontsize=24, fontname = "roboto"]
+  ranksep = 1
+  nodesep = .25
+  edge [style="setlinewidth(3)"]
+
+  subgraph cluster_1 {
+    color=black;
+    rankdir = "TB";
+
+    v1 [label="x"]
+    product [label="*"]
+    product -> v1
+    v2 [label="y"]
+    product -> v2
+  }
+
+  plus [shape=box, label="+"]
+}

@@ -1,0 +1,17 @@
+digraph treeSitterParseProgram0 {
+  graph [fontsize=24, fontname = "roboto"]
+  edge [fontsize=24, fontname = "roboto"]
+  node [fontsize=24, fontname = "roboto"]
+  ranksep = .25
+  nodesep = .1
+  edge [style="setlinewidth(3)"]
+
+  p -> v [arrowhead=none]
+  x [shape=none, label="x"]
+  product [shape=none, label="*"]
+  y [shape=none, label="y"]
+  plus [shape=none, label="+"]
+  z [shape=none, label="z"]
+  v [shape=none, label=""]
+  p [shape=none, label=""]
+}

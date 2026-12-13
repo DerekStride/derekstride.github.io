@@ -1,0 +1,22 @@
+digraph treeSitterGLRError1 {
+  graph [fontsize=24, fontname = "roboto"]
+  edge [fontsize=24, fontname = "roboto", style="setlinewidth(3)"]
+  node [fontsize=24, fontname = "roboto"]
+  ranksep = 0.5
+  nodesep = .25
+
+  program [label="program"]
+  for [label="for_statement"]
+  keyword_for [label="for"]
+  error [label="ERROR"]
+  if [label="if"]
+  etc [label="... omitted ..."]
+  end [shape=none label="END"]
+
+  program -> for [arrowhead="none"]
+  for -> keyword_for [arrowhead="none"]
+  for -> error [arrowhead="none"]
+  error -> if [arrowhead="none"]
+  for -> etc [arrowhead="none"]
+  program -> end [arrowhead="none"]
+}

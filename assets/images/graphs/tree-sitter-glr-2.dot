@@ -1,0 +1,25 @@
+digraph treeSitterGLR2 {
+  graph [fontsize=24, fontname = "roboto"]
+  edge [fontsize=24, fontname = "roboto", style="setlinewidth(3)"]
+  node [fontsize=24, fontname = "roboto"]
+  rankdir = "LR";
+  ranksep = 0.5
+  nodesep = .25
+
+  first [label="1"]
+  second [label="34"]
+  third [label="1890"]
+  fourth [label="9"]
+  fifth [label="579"]
+  sixth [label="309"]
+  seventh [label="804"]
+  eighth [label="806"]
+
+  first -> second [arrowhead="none" label="identifier"]
+  second -> third [arrowhead="none" label="="]
+  third -> fourth [arrowhead="none" label="("]
+  fourth -> fifth [arrowhead="none" label="identifier"]
+  fifth -> sixth [arrowhead="none" label=")"]
+  fourth -> seventh [arrowhead="none" label="_expression"]
+  seventh -> eighth [arrowhead="none" label=")"]
+}
