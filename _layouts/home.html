@@ -6,8 +6,16 @@ layout: default
   {{- content -}}
 </main>
 
-<footer class="pt-16 text-gray-400 pt-10 sm:pt-12 font-light">
-  <div class="flex flex-row gap-x-8">
+<footer class="mt-16 border-t border-gray-200 pt-6 pb-8 text-sm text-gray-500">
+  <nav aria-label="Site navigation" class="flex flex-wrap gap-x-6 gap-y-2">
+    <a class="hover:text-gray-900" href="/posts">Posts</a>
+    <a class="hover:text-gray-900" href="/talks">Talks</a>
+    <a class="hover:text-gray-900" href="/ideas">Ideas</a>
+    <a class="hover:text-gray-900" href="/books">Books</a>
+    <a class="hover:text-gray-900" href="/notes">Notes</a>
+    <a class="hover:text-gray-900" href="/flashcards">Flashcards</a>
+  </nav>
+  <div class="mt-6 flex flex-row gap-x-8 text-gray-400">
     <a href="mailto:{{- site.data.general.email -}}" title="Email me" target="_blank" class="hover:text-gray-800" rel="noopener noreferrer" target="_blank">
       <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-xl hover:text-gray-800" viewBox="0 0 512 512">
         <path d="M424 80H88a56.06 56.06 0 00-56 56v240a56.06 56.06 0 0056 56h336a56.06 56.06 0 0056-56V136a56.06 56.06 0 00-56-56zm-14.18 92.63l-144 112a16 16 0 01-19.64 0l-144-112a16 16 0 1119.64-25.26L256 251.73l134.18-104.36a16 16 0 0119.64 25.26z"></path>

@@ -21,17 +21,6 @@ Want to chat? Feel free to [email](mailto:{{- site.data.general.email -}}) me.
 
 [I wrote {{ site.posts.size }} posts](/posts). {% include posts-rss.md %}
 
-## Notes
-
-{% assign sorted_notes = site.notes | sort: 'priority' | reverse %}
-{% for note in sorted_notes limit: entry_limit -%}
-  [{{ note.title }}]({{ note.url }})
-
-  {{ note.excerpt }}
-{% endfor %}
-
-[I wrote {{ site.notes.size }} notes](/notes).
-
 ## Talks
 
 {% for talk in site.talks limit: entry_limit -%}
@@ -41,16 +30,6 @@ Want to chat? Feel free to [email](mailto:{{- site.data.general.email -}}) me.
 {% endfor %}
 
 [I presented {{ site.talks.size }} talks](/talks). {% include talks-rss.md %}
-
-## Bookshelf
-
-{% for book in site.books limit: entry_limit -%}
-  [{{ book.title }}]({{ book.url }}) <span class="text text-gray-500">({{ book.date | date: "%Y-%m-%d" }})</span>
-
-  {{ book.excerpt }}
-{% endfor %}
-
-[I wrote notes for {{ site.books.size }} books](/books). {% include books-rss.md %}
 
 ## Ideas
 

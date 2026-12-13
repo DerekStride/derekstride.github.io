@@ -33,6 +33,18 @@
       </nav>
     {%- endif -%}
     {{- content -}}
+    {%- if page.id != "home" -%}
+      <footer class="mt-16 border-t border-gray-200 pt-6 pb-8 text-sm text-gray-500">
+        <nav aria-label="Site navigation" class="flex flex-wrap gap-x-6 gap-y-2">
+          <a class="hover:text-gray-900" href="/posts">Posts</a>
+          <a class="hover:text-gray-900" href="/talks">Talks</a>
+          <a class="hover:text-gray-900" href="/ideas">Ideas</a>
+          <a class="hover:text-gray-900" href="/books">Books</a>
+          <a class="hover:text-gray-900" href="/notes">Notes</a>
+          <a class="hover:text-gray-900" href="/flashcards">Flashcards</a>
+        </nav>
+      </footer>
+    {%- endif -%}
   </div>
 </body>
 </html>
