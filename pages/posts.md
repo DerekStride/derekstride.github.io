@@ -3,6 +3,7 @@ layout: collection-index
 id: posts
 title: Posts
 feed-name: posts
+permalink: /posts
 ---
 
 {% for post in site.posts -%}

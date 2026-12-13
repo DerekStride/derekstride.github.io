@@ -3,6 +3,7 @@ layout: collection-index
 id: talks
 title: Talks
 feed-name: talks
+permalink: /talks
 ---
 
 {% for talk in site.talks -%}

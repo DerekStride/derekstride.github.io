@@ -3,6 +3,7 @@ layout: collection-index
 id: books
 title: Book Notes
 feed-name: books
+permalink: /books
 ---
 
 {% for book in site.books -%}

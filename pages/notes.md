@@ -3,6 +3,7 @@ layout: collection-index
 id: notes
 title: Notes
 feed-name: notes
+permalink: /notes
 ---
 
 {% assign sorted_notes = site.notes | sort: 'priority' | reverse %}
