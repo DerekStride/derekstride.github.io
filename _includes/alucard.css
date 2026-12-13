@@ -2,7 +2,8 @@
 .highlight .hll { background-color: #f0e9d2; }
 .highlight { overflow-x: auto; padding: 12px 14px; border: 1.5px solid #19171f; border-radius: 6px; background: #fffbeb; color: #1f1f1f; }
 .highlight pre { margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; font-size: inherit; line-height: inherit; overflow: visible; }
-.highlight + .highlight { margin-top: 14px; }
+.highlighter-rouge { margin-bottom: 14px; }
+.highlighter-rouge + .highlighter-rouge { margin-top: 14px; }
 .highlight .c, .highlight .ch, .highlight .cm, .highlight .cpf, .highlight .c1, .highlight .cs { color: #6c664b; font-style: italic; }
 .highlight .err { color: #cb3a2a; }
 .highlight .k, .highlight .kc, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .o, .highlight .ow { color: #a3144d; }
