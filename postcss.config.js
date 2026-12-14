@@ -1,11 +1,11 @@
 module.exports = {
   plugins: [
     require('postcss-import'),
-    require('tailwindcss'),
-    require("postcss-nested"),
+    require('@tailwindcss/postcss'),
+    require("postcss-nested").default,
     require('autoprefixer'),
     ...(process.env.JEKYLL_ENV == "production"
-      ? [require('cssnano')({ preset: 'default' })]
+      ? [require('cssnano')()]
       : [])
   ]
 };
