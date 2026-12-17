@@ -1,6 +1,7 @@
 ---
-layout: default
+layout: oauth-app
 title: Terms of Service
+description: Terms of service for dereks-icloud-sync, a personal calendar synchronization app used only by Derek.
 permalink: /hidden/caldav2google/tos
 ---
 

@@ -1,6 +1,7 @@
 ---
-layout: default
+layout: oauth-app
 title: dereks-icloud-sync
+description: A personal app that synchronizes Derek's iCloud calendar with Google Calendar. Used only by Derek.
 permalink: /hidden/caldav2google
 ---
 

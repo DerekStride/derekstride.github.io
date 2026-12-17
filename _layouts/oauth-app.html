@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>{{ page.title }} · dereks-icloud-sync</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description }}">
+  <meta property="og:site_name" content="dereks-icloud-sync">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #252525; background: #fff; }
+    body { box-sizing: border-box; max-width: 44rem; margin: 0 auto; padding: 3rem 1.5rem; line-height: 1.65; }
+    *, *::before, *::after { box-sizing: inherit; }
+    main { border: 1px solid #ddd; border-radius: 8px; padding: 2rem; }
+    h1 { margin: 0 0 1rem; font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.2; }
+    p { margin: 0 0 1rem; }
+    ul { margin: 1.25rem 0 0; padding-left: 1.25rem; }
+    a { color: #2457a7; }
+    a:focus-visible { outline: 3px solid #2457a7; outline-offset: 3px; }
+    @media (max-width: 32rem) { body { padding: 1rem; } main { padding: 1.25rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>
