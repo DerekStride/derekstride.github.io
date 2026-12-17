@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Privacy Policy
-permalink: /hidden/privacy-internal-app
+permalink: /hidden/caldav2google/privacy
 ---
 
 # Privacy Policy

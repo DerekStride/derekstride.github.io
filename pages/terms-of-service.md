@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Terms of Service
-permalink: /hidden/tos-internal-app
+permalink: /hidden/caldav2google/tos
 ---
 
 # Terms of Service
