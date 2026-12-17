@@ -1,0 +1,9 @@
+---
+layout: default
+title: Privacy Policy
+permalink: /hidden/privacy-internal-app
+---
+
+# Privacy Policy
+
+This personal calendar-sync app is used only by me; calendar data is used to synchronize my calendars, stored only on my devices and my Google Calendar, and never shared or sold.
